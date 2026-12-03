@@ -1,0 +1,5 @@
+1,Paracetamol 500 mg,0.25,94,no
+2,Amoxicilina 500 mg,0.80,30,si
+3,Ibuprofeno 400 mg,0.30,60,no
+4,Ibuprofeno,2.00,1,si
+5,sixseven,1.50,12,no
